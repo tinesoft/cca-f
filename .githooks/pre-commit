@@ -1,0 +1,14 @@
+#!/bin/sh
+# Stamps a fresh UTC timestamp into service-worker.js's CACHE_VERSION on
+# every commit, so the offline cache is automatically invalidated whenever
+# content changes — no one has to remember to bump a version by hand.
+# Enabled via `git config core.hooksPath .githooks` (see README.md).
+set -e
+
+SW_FILE="service-worker.js"
+[ -f "$SW_FILE" ] || exit 0
+
+STAMP=$(date -u +%Y%m%d%H%M%S)
+sed -i.bak "s/^const CACHE_VERSION = .*/const CACHE_VERSION = \"$STAMP\";/" "$SW_FILE"
+rm -f "$SW_FILE.bak"
+git add "$SW_FILE"
