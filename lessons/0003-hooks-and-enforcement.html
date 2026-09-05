@@ -8,6 +8,7 @@
 <link rel="icon" href="../assets/icons/favicon-32.png" sizes="32x32">
 <link rel="apple-touch-icon" href="../assets/icons/apple-touch-icon-180.png">
 <script src="../assets/pwa.js" defer></script>
+<script src="../assets/progress.js" defer></script>
 <script src="../assets/quiz.js" defer></script>
 <script src="../assets/theme-toggle.js" defer></script>
 <script src="../assets/coverage.js" defer></script>
@@ -15,6 +16,8 @@
 <p class="kicker">Lesson 3 · Domain 1 — Agentic Architecture &amp; Orchestration (27% of exam)</p>
 <h1>Hooks: Guaranteed Compliance vs. Probabilistic Guidance</h1>
 <p>This is the single most-tested distinction in Domain 1, and it shows up disguised in half a dozen different scenarios: <strong>a prompt instruction is a suggestion; a hook is a guarantee.</strong> Knowing which one a situation actually needs is the skill.</p>
+
+<div id="progress-mount"></div>
 
 <h2>Prompts have a non-zero failure rate</h2>
 <p>Telling the model in a system prompt that "customer verification via <code>get_customer</code> is mandatory before order operations" will work most of the time. Most of the time is not good enough when the downstream action is a financial one. The official exam guide's own numbers make this concrete: a support agent skips <code>get_customer</code> and calls <code>lookup_order</code> on the customer's stated name alone in <strong>12% of cases</strong> — occasionally misidentifying accounts and issuing refunds to the wrong person.</p>

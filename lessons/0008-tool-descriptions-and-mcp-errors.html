@@ -8,6 +8,7 @@
 <link rel="icon" href="../assets/icons/favicon-32.png" sizes="32x32">
 <link rel="apple-touch-icon" href="../assets/icons/apple-touch-icon-180.png">
 <script src="../assets/pwa.js" defer></script>
+<script src="../assets/progress.js" defer></script>
 <script src="../assets/quiz.js" defer></script>
 <script src="../assets/theme-toggle.js" defer></script>
 <script src="../assets/coverage.js" defer></script>
@@ -15,6 +16,8 @@
 <p class="kicker">Lesson 8 · Domain 2 — Tool Design &amp; MCP Integration (18% of exam)</p>
 <h1>Tool Descriptions &amp; Structured MCP Errors</h1>
 <p>Domain 2 is about the interface between Claude and the systems it calls. The two ideas in this lesson both come down to the same principle: <strong>the model can only act as well as the information you give it</strong> — about which tool to pick, and about what went wrong when one fails.</p>
+
+<div id="progress-mount"></div>
 
 <h2>Descriptions are the selection mechanism</h2>
 <p>Not the tool's name. Not its internal implementation. The <em>description</em> is what the model actually reads to decide which tool fits a given request. Minimal or near-identical descriptions across similar tools produce unreliable routing — not because the model is confused, but because it genuinely doesn't have enough information to differentiate.</p>

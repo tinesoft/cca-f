@@ -8,6 +8,7 @@
 <link rel="icon" href="../assets/icons/favicon-32.png" sizes="32x32">
 <link rel="apple-touch-icon" href="../assets/icons/apple-touch-icon-180.png">
 <script src="../assets/pwa.js" defer></script>
+<script src="../assets/progress.js" defer></script>
 <script src="../assets/quiz.js" defer></script>
 <script src="../assets/theme-toggle.js" defer></script>
 <script src="../assets/coverage.js" defer></script>
@@ -15,6 +16,8 @@
 <p class="kicker">Lesson 7 · Domain 3 — Claude Code Configuration &amp; Workflows (20% of exam)</p>
 <h1>Plan Mode, Iterative Refinement &amp; CI/CD</h1>
 <p>Three task statements, one closing lesson for Domain 3: when to plan before acting, how to steer Claude Code toward a working result faster, and how to run it unattended in a pipeline.</p>
+
+<div id="progress-mount"></div>
 
 <h2>Plan mode vs. direct execution</h2>
 <p>The official guide's own sample question sets the bar clearly: restructuring a monolith into microservices — dozens of files touched, multiple valid service boundaries, real architectural tradeoffs to weigh. The correct move is <strong>plan mode</strong>: explore the codebase, understand dependencies, and design an approach before any code changes. Starting direct execution and "letting structure emerge incrementally" risks exactly the costly rework plan mode exists to prevent.</p>

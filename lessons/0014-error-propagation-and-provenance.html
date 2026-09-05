@@ -8,6 +8,7 @@
 <link rel="icon" href="../assets/icons/favicon-32.png" sizes="32x32">
 <link rel="apple-touch-icon" href="../assets/icons/apple-touch-icon-180.png">
 <script src="../assets/pwa.js" defer></script>
+<script src="../assets/progress.js" defer></script>
 <script src="../assets/quiz.js" defer></script>
 <script src="../assets/theme-toggle.js" defer></script>
 <script src="../assets/coverage.js" defer></script>
@@ -15,6 +16,8 @@
 <p class="kicker">Lesson 14 · Domain 5 — Context Management &amp; Reliability (15% of exam)</p>
 <h1>Error Propagation, Scratchpads &amp; Provenance</h1>
 <p>The last lesson in the core curriculum. Four task statements, all variations on one idea: when something fails or gets uncertain deep inside a multi-agent or long-running system, the information needed to recover has to survive the trip back up — nothing here forgives silence.</p>
+
+<div id="progress-mount"></div>
 
 <h2>Structured error propagation</h2>
 <p>The official guide's sample question: a web-search subagent times out mid-research. What should it hand back to the coordinator?</p>

@@ -7,7 +7,7 @@
    remember to do it by hand. No "update available" prompt: a new version
    simply takes over the next time the site is opened in a fresh tab,
    per the default service worker lifecycle. */
-const CACHE_VERSION = "20260823220750";
+const CACHE_VERSION = "20260905081221";
 const CACHE_NAME = "cca-f-" + CACHE_VERSION;
 
 // Hand-maintained, same as this repo's no-build-tool convention — add a
@@ -22,6 +22,8 @@ const PRECACHE_URLS = [
   "./assets/coverage.js",
   "./assets/theme-toggle.js",
   "./assets/pwa.js",
+  "./assets/progress.js",
+  "./assets/progress-ui.js",
   "./assets/icons/icon-192.png",
   "./assets/icons/icon-512.png",
   "./assets/icons/icon-maskable-512.png",

@@ -8,6 +8,7 @@
 <link rel="icon" href="../assets/icons/favicon-32.png" sizes="32x32">
 <link rel="apple-touch-icon" href="../assets/icons/apple-touch-icon-180.png">
 <script src="../assets/pwa.js" defer></script>
+<script src="../assets/progress.js" defer></script>
 <script src="../assets/quiz.js" defer></script>
 <script src="../assets/theme-toggle.js" defer></script>
 <script src="../assets/coverage.js" defer></script>
@@ -15,6 +16,8 @@
 <p class="kicker">Lesson 9 · Domain 2 — Tool Design &amp; MCP Integration (18% of exam)</p>
 <h1>Scoping Tools Across Agents &amp; Servers</h1>
 <p>Last Domain 2 lesson. Three task statements, one theme: an agent — or a whole team — with unrestricted access to everything makes worse decisions than one with a small, well-scoped set of options.</p>
+
+<div id="progress-mount"></div>
 
 <h2>Fewer tools per agent, not more</h2>
 <p>Giving an agent 18 tools instead of 4–5 doesn't make it more capable — it degrades tool selection reliability by increasing decision complexity at every turn. Worse: agents given tools outside their actual specialization tend to misuse them. A synthesis subagent with web-search access will occasionally go searching instead of synthesizing, even though a dedicated search subagent already exists for exactly that. The fix is scoping: restrict each subagent's tools to what its role actually needs, with narrow, deliberate exceptions for genuinely high-frequency cross-role needs (a scoped <code>verify_fact</code> tool for a synthesis agent, say) rather than open access.</p>

@@ -8,6 +8,7 @@
 <link rel="icon" href="../assets/icons/favicon-32.png" sizes="32x32">
 <link rel="apple-touch-icon" href="../assets/icons/apple-touch-icon-180.png">
 <script src="../assets/pwa.js" defer></script>
+<script src="../assets/progress.js" defer></script>
 <script src="../assets/quiz.js" defer></script>
 <script src="../assets/theme-toggle.js" defer></script>
 <script src="../assets/coverage.js" defer></script>
@@ -15,6 +16,8 @@
 <p class="kicker">Lesson 11 · Domain 4 — Prompt Engineering &amp; Structured Output (20% of exam)</p>
 <h1>Structured Output &amp; Validation Loops</h1>
 <p>Explicit criteria and few-shot examples shape <em>what</em> Claude decides. This lesson is about guaranteeing the <em>shape</em> of what comes back — and knowing exactly where that guarantee stops.</p>
+
+<div id="progress-mount"></div>
 
 <h2>tool_use + JSON schema: what it actually guarantees</h2>
 <p>Defining an extraction tool with an <code>input_schema</code> and reading the result out of the <code>tool_use</code> block is the reliable way to get schema-compliant structured output. It eliminates an entire class of failure — malformed JSON, missing quotes, trailing commas — that used to require regex cleanup on free-text output.</p>

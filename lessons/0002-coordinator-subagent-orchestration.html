@@ -8,6 +8,7 @@
 <link rel="icon" href="../assets/icons/favicon-32.png" sizes="32x32">
 <link rel="apple-touch-icon" href="../assets/icons/apple-touch-icon-180.png">
 <script src="../assets/pwa.js" defer></script>
+<script src="../assets/progress.js" defer></script>
 <script src="../assets/quiz.js" defer></script>
 <script src="../assets/theme-toggle.js" defer></script>
 <script src="../assets/coverage.js" defer></script>
@@ -15,6 +16,8 @@
 <p class="kicker">Lesson 2 · Domain 1 — Agentic Architecture &amp; Orchestration (27% of exam)</p>
 <h1>Coordinator/Subagent Orchestration</h1>
 <p>Lesson 1 gave you the loop a single agent runs. Multi-agent systems are just that loop, run by several agents at once — but only if you get the wiring between them right. The exam tests this wiring, not the loop itself, at this level.</p>
+
+<div id="progress-mount"></div>
 
 <h2>Hub-and-spoke, not mesh</h2>
 <p>A coordinator agent owns every inter-subagent communication: it decomposes the task, delegates to subagents, and aggregates their results. Subagents never talk to each other directly — everything routes through the hub. This isn't a style preference; it's what gives you observability, consistent error handling, and a single place to control information flow.</p>

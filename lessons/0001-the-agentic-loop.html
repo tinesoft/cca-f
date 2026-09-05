@@ -8,6 +8,7 @@
 <link rel="icon" href="../assets/icons/favicon-32.png" sizes="32x32">
 <link rel="apple-touch-icon" href="../assets/icons/apple-touch-icon-180.png">
 <script src="../assets/pwa.js" defer></script>
+<script src="../assets/progress.js" defer></script>
 <script src="../assets/quiz.js" defer></script>
 <script src="../assets/theme-toggle.js" defer></script>
 <script src="../assets/coverage.js" defer></script>
@@ -15,6 +16,8 @@
 <p class="kicker">Lesson 1 · Domain 1 — Agentic Architecture &amp; Orchestration (27% of exam)</p>
 <h1>The Agentic Loop</h1>
 <p>Every agent you'll design for this exam — customer support bot, research coordinator, CI reviewer — runs on the same underlying mechanism. Get this one loop exactly right and a large share of Domain 1's "knowledge of" bullets fall out for free.</p>
+
+<div id="progress-mount"></div>
 
 <h2>The mechanism</h2>
 <p>An agentic loop is nothing more than: send a request to Claude, inspect what it decided to do, act on that decision, and repeat. The entire "decision" is carried in one field on the response: <code>stop_reason</code>.</p>

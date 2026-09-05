@@ -8,6 +8,7 @@
 <link rel="icon" href="../assets/icons/favicon-32.png" sizes="32x32">
 <link rel="apple-touch-icon" href="../assets/icons/apple-touch-icon-180.png">
 <script src="../assets/pwa.js" defer></script>
+<script src="../assets/progress.js" defer></script>
 <script src="../assets/quiz.js" defer></script>
 <script src="../assets/theme-toggle.js" defer></script>
 <script src="../assets/coverage.js" defer></script>
@@ -15,6 +16,8 @@
 <p class="kicker">Lesson 12 · Domain 4 — Prompt Engineering &amp; Structured Output (20% of exam)</p>
 <h1>Batch Processing &amp; Independent Review</h1>
 <p>Closing out Domain 4 with two efficiency questions: when should a workload run asynchronously instead of live, and when should review happen in a different "mind" than the one that generated the work?</p>
+
+<div id="progress-mount"></div>
 
 <h2>The Message Batches API: the tradeoff in one line</h2>
 <p><strong>50% cheaper, up to a 24-hour processing window, no latency SLA.</strong> That's the whole shape of the decision. It fits non-blocking, latency-tolerant workloads well — overnight reports, weekly audits, nightly test generation. It's the wrong tool the moment something is on a blocking path, like a pre-merge CI check that needs to complete in minutes: there's no guarantee it will, and occasionally it won't.</p>

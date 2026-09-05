@@ -21,7 +21,7 @@ function shuffle(array) {
 }
 
 function initQuizzes() {
-  document.querySelectorAll("[data-quiz]").forEach((quiz) => {
+  document.querySelectorAll("[data-quiz]").forEach((quiz, quizIndex) => {
     const originalIndex = parseInt(quiz.dataset.correct, 10);
     const optionsContainer = quiz.querySelector(".quiz-options");
     const originalOptions = Array.from(quiz.querySelectorAll(".quiz-option"));
@@ -44,8 +44,10 @@ function initQuizzes() {
           else if (j === i) b.classList.add("incorrect");
         });
 
+        const isCorrect = i === correctIndex;
+        if (window.CCAProgress) window.CCAProgress.recordQuizResult(quizIndex, isCorrect);
+
         if (feedback) {
-          const isCorrect = i === correctIndex;
           feedback.textContent = isCorrect
             ? feedback.dataset.correctText || "Correct."
             : feedback.dataset.incorrectText || "Not quite.";
