@@ -7,7 +7,7 @@
    remember to do it by hand. No "update available" prompt: a new version
    simply takes over the next time the site is opened in a fresh tab,
    per the default service worker lifecycle. */
-const CACHE_VERSION = "20260905081221";
+const CACHE_VERSION = "20260906133320";
 const CACHE_NAME = "cca-f-" + CACHE_VERSION;
 
 // Hand-maintained, same as this repo's no-build-tool convention — add a
